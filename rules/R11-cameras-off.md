@@ -47,4 +47,5 @@ choice.
 
 **"I can't read people without seeing them."** In a 15-minute decision meeting with a pre-read
 brief, the content carries the meeting. For conversations where faces truly matter, such as
-sensitive personal topics (R4), anyone may turn their camera on, and both people can agree to.
+sensitive personal topics (R4), anyone may turn their camera on, and both people can agree to
+turn theirs on together.

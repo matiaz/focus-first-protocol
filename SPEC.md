@@ -3,9 +3,10 @@
 | | |
 |---|---|
 | Version | 1.0 |
-| Status | Draft |
+| Status | Released |
 | Date | 2026-12-03 |
 | License | [CC BY 4.0](LICENSE) |
+| Translations | [Español](es/SPEC.md) |
 
 ## 1. Purpose
 
@@ -22,6 +23,9 @@ small enough to fit in the afternoon.
 The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as described in
 [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174)
 when, and only when, they appear in capitals.
+
+This English text is normative. Translations are provided for convenience; where they differ, the
+English text prevails.
 
 Each rule links to a page explaining why it exists, what the evidence says, and how to apply it.
 Evidence ratings are defined in [section 8](#8-evidence-ratings).

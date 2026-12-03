@@ -3,7 +3,9 @@
 An open, versioned protocol for meetings: **meet less, meet shorter, and protect the hours where
 real work happens.**
 
-> Version 1.0 · Draft · [Read the spec](SPEC.md)
+English · [Español](es/README.md)
+
+> Version 1.0 · Released 2026-12-03 · [Read the spec](SPEC.md)
 
 ## The idea
 

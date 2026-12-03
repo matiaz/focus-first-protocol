@@ -10,7 +10,9 @@ made carefully and recorded in the [changelog](CHANGELOG.md).
 2. **Corrections.** A misquoted figure, a broken link, a claim that goes further than its source.
 3. **Field reports.** You adopted the protocol: what changed, what broke, what you overrode, and why.
 4. **Clarifications.** Wording that can be read two ways.
-5. **Translations.** Open an issue first so we can agree on the structure.
+5. **Translations.** Translations live in a folder named after the language code (e.g. `es/`) and
+   mirror the English file layout. The English text is normative. Open an issue before starting a
+   new language, and update every translation when the English text changes.
 
 ## Proposing a rule change
 
