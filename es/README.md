@@ -1,13 +1,13 @@
 # Focus First Protocol
 
-[English](../README.md) · Español
+[English](../README.md) · Español · [Português](../pt/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md)
 
 > Esta es una traducción. La versión en inglés es la normativa; si hay alguna diferencia, prevalece el texto en inglés.
 
 Un protocolo abierto y versionado para las reuniones: **reúnete menos, reúnete por menos tiempo y
 protege las horas en las que ocurre el trabajo real.**
 
-> Versión 1.0 · Publicada · [Lee la especificación](SPEC.md)
+> Versión 1.0.1 · Publicada · [Lee la especificación](SPEC.md) · [Versiones](https://github.com/matiaz/focus-first-protocol/releases)
 
 ## La idea
 

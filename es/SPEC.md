@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Versión | 1.0 |
+| Versión | 1.0.1 |
 | Estado | Publicada |
 | Fecha | 2026-12-03 |
 | Licencia | [CC BY 4.0](../LICENSE) |
@@ -24,6 +24,9 @@ las reuniones que quedan lo bastante pequeñas como para caber en la tarde.
 Las palabras clave DEBE, NO DEBE, DEBERÍA, NO DEBERÍA y PUEDE se usan como se describe en
 [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) y [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174)
 cuando, y solo cuando, aparecen en mayúsculas.
+
+El texto en inglés es el normativo. Las traducciones se ofrecen por conveniencia; si hay alguna
+diferencia, prevalece el texto en inglés.
 
 Cada regla enlaza a una página que explica por qué existe, qué dice la evidencia y cómo aplicarla.
 Los niveles de evidencia se definen en la [sección 8](#8-niveles-de-evidencia).
@@ -233,13 +236,18 @@ Por qué: [rules/R16-emergency-override.md](rules/R16-emergency-override.md)
 
 ## 7. Versionado
 
-Las versiones se numeran `MAJOR.MINOR`.
+Las versiones se numeran `MAJOR.MINOR.PATCH`. Los equipos citan `MAJOR.MINOR` (por ejemplo, "FFP v1.0"),
+porque solo esos números cambian las reglas.
 
 - **MAJOR** aumenta cuando se elimina una regla, o cuando su significado cambia de una forma que
   puede invalidar una adopción existente (por ejemplo, un DEBERÍA pasa a ser un DEBE, o cambia un
   límite).
 - **MINOR** aumenta con nuevas reglas DEBERÍA o PUEDE, aclaraciones que mantienen el significado y
   actualizaciones de la evidencia.
+- **PATCH** aumenta con cambios que no tocan ninguna regla: traducciones, correcciones de erratas y
+  enlaces rotos.
+- Cada versión se etiqueta en el repositorio (por ejemplo, `v1.0.1`) y se publica como una versión
+  con su entrada en el historial de cambios.
 - Los números de regla nunca se reutilizan. Una regla eliminada conserva su número, marcada como
   retirada.
 

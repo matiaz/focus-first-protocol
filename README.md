@@ -3,9 +3,9 @@
 An open, versioned protocol for meetings: **meet less, meet shorter, and protect the hours where
 real work happens.**
 
-English · [Español](es/README.md)
+English · [Español](es/README.md) · [Português](pt/README.md) · [Français](fr/README.md) · [Deutsch](de/README.md)
 
-> Version 1.0 · Released 2026-12-03 · [Read the spec](SPEC.md)
+> Version 1.0.1 · Released 2026-12-03 · [Read the spec](SPEC.md) · [Releases](https://github.com/matiaz/focus-first-protocol/releases)
 
 ## The idea
 

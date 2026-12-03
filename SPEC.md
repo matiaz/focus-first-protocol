@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| Version | 1.0 |
+| Version | 1.0.1 |
 | Status | Released |
 | Date | 2026-12-03 |
 | License | [CC BY 4.0](LICENSE) |
-| Translations | [Español](es/SPEC.md) |
+| Translations | [Español](es/SPEC.md) · [Português](pt/SPEC.md) · [Français](fr/SPEC.md) · [Deutsch](de/SPEC.md) |
 
 ## 1. Purpose
 
@@ -223,12 +223,16 @@ Why: [rules/R16-emergency-override.md](rules/R16-emergency-override.md)
 
 ## 7. Versioning
 
-Versions are numbered `MAJOR.MINOR`.
+Versions are numbered `MAJOR.MINOR.PATCH`. Teams cite `MAJOR.MINOR` (for example "FFP v1.0"),
+because only those numbers change the rules.
 
 - **MAJOR** increases when a rule is removed, or when its meaning changes in a way that can break an
   existing adoption (for example, a SHOULD becomes a MUST, or a limit changes).
 - **MINOR** increases for new SHOULD or MAY rules, clarifications that keep the meaning, and
   evidence updates.
+- **PATCH** increases for changes that touch no rule: translations, typo fixes and broken links.
+- Every version is tagged in the repository (for example `v1.0.1`) and published as a release with
+  its changelog entry.
 - Rule numbers are never reused. A removed rule keeps its number, marked as withdrawn.
 
 ## 8. Evidence ratings
